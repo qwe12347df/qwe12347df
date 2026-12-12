@@ -17,10 +17,12 @@
 
 ### 🚀 Featured Projects / 精选项目
 
-| 项目 | 定位与亮点 | 核心技术 |
-|---|---|---|
-| [**ai-dev-workflow**](https://github.com/qwe12347df/ai-dev-workflow) | **“用 AI 写代码，写代码是第 7 步”** — 将需求、原型、设计、清单、验收固化为七道关卡的 Agent Skill，避免 AI 盲写返工 | `Python` · `Agent Skill` |
-| [**comfyui-studio**](https://github.com/qwe12347df/comfyui-studio) | **本地 AIGC 一站式创作台** — 把 FLUX / SDXL 文生图与 Wan 2.2 视频生成收进单个本地网页，附 Windows 一键部署脚本 | `HTML` · `PowerShell` · `ComfyUI` |
+<!-- PROJECTS:START -->
+| 项目 | 定位与亮点 | 核心技术 | 最近更新 |
+|---|---|---|---|
+| [**ai-dev-workflow**](https://github.com/qwe12347df/ai-dev-workflow) (★ 1) | 用 AI 写代码，写代码是第 7 步。七道关卡的开发规划 skill，动手前先给你一份可勾选的开发清单。 | `Python` · `agent-skills` · `claude-code` | `2026-12-07` |
+| [**comfyui-studio**](https://github.com/qwe12347df/comfyui-studio) (★ 1) | Unified local web UI for ComfyUI: text-to-image, text-to-video, image-to-video | `HTML` | `2026-11-30` |
+<!-- PROJECTS:END -->
 
 ---
 
@@ -33,5 +35,5 @@
 ---
 
 <div align="center">
-<sub>Built with focus on clarity, reproducibility, and real-world usability.</sub>
+<sub>Auto-updated daily via GitHub Actions · Built with focus on clarity and real-world usability.</sub>
 </div>
